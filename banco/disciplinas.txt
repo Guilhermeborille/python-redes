@@ -1,0 +1,2 @@
+OO,Efigenio,quarta,1,0
+manejo,izabel,segunda,3,1
